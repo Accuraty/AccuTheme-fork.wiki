@@ -2,8 +2,8 @@
 
 ## How do I...
 
-### Add brand (client) colors and get Boostrap to use some of them?
+### [Add brand (client) colors and get Bootstrap using some of them?](/Accuraty/AccuTheme/wiki/Colors) [WIP]
 
-### Add the brand font(s) and get Boostrap using them?
+### Add the brand font(s) and get Boostrap using them? [future]
 
 
