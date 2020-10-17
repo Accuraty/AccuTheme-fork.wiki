@@ -17,7 +17,7 @@ Results in:
 
 ## Recommended (for Accuraty projects)
 
-The following ones have been researched and tested, these are the RECOMMENDED settings for getting these things on the page.
+The following ones have been researched and tested, these are the RECOMMENDED settings for getting these things on the page and for AccuThem these normally these appear in `/Portals/_default/skins/AccuTheme/includes/_preheader.ascx`.
 
 ### FontAwesome Pro Kit
 _Last reviewed 20201017 JRF_
