@@ -15,5 +15,33 @@ Results in:
 <script src="https://kit.fontawesome.com/90e9235c3d.js" async="async" defer="defer" crossorigin="anonymous" type="text/javascript"></script>
 ```
 
+## Recommended (for Accuraty projects)
+
+The following ones have been researched and tested, these are the RECOMMENDED settings for getting these things on the page.
+
+### FontAwesome Pro Kit
+_Last reviewed 20201017 JRF_
+```
+<dnn:DnnJsInclude
+  FilePath="https://kit.fontawesome.com/0123456789.js"
+  ForceProvider="DnnFormBottomProvider"
+  Priority="100"
+  HtmlAttributesAsString="async:async,defer:defer,crossorigin:anonymous"
+  runat="server"
+/>
+```
+
+### Adobe TypeKit CSS include
+_Last reviewed 20201017 JRF_
+```
+<dnn:DnnCssInclude
+  FilePath="https://use.typekit.net/nnnnnn7.css"
+  Priority="1"
+  HtmlAttributesAsString="async:async,defer:defer"
+  runat="server"
+/>
+```
+
+
 Notes:
 * we like to pronouce "resources," "race horses."
