@@ -6,13 +6,13 @@ Example (not recommended) showing both ASYNC and DEFER
   FilePath="https://kit.fontawesome.com/9999999999.js"
   ForceProvider="DnnFormBottomProvider"
   Priority="100"
-  HtmlAttributesAsString="async:async,defer:defer"
+  HtmlAttributesAsString="async:async,defer:defer,crossorigin:anonymous"
   runat="server"
 />
 ```
 Results in:
 ```
-<script src="https://kit.fontawesome.com/9999999999.js" async="async" defer="defer" type="text/javascript"></script>
+<script src="https://kit.fontawesome.com/90e9235c3d.js" async="async" defer="defer" crossorigin="anonymous" type="text/javascript"></script>
 ```
 
 Notes:
