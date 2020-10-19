@@ -31,7 +31,7 @@ Accuraty has and uses a full FontAwesome Pro license on most projects.
 
 [WIP]
 
-See [Resources to get it added to the project](/AccuTheme/wiki/Resources).
+See [Resources to get it added to the project](/Accuraty/AccuTheme/wiki/Resources).
 
 Usage... [WIP]
 
@@ -47,7 +47,7 @@ This would be the same code snippets as above, except the function you use would
 ```
 
 See the code:
-- [Gulp task to get Bootstrap's SVGs](https://github.com/chrismlusk/accuraty-templates/blob/AccuTheme/gulpfile.js/tasks/copy.js)
+- [Gulp task to get Bootstrap's SVGs](/Accuraty/AccuTheme/gulpfile.js/tasks/copy.js)
 - [AccuKit functions](https://github.com/chrismlusk/accuraty-templates/blob/AccuTheme/app/App_Code/AccuKit.cshtml#L46-L60)
 - [Example use in a Skin template](https://github.com/chrismlusk/accuraty-templates/blob/AccuTheme/app/Portals/_default/Skins/AccuTheme/includes/_header.ascx#L1-L2)
 - [Example use in a Razor file](https://github.com/chrismlusk/accuraty-templates/blob/AccuTheme/app/Portals/_default/Skins/AccuTheme/menus/NavPrimary/NavPrimary.cshtml#L113)
