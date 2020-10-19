@@ -23,6 +23,8 @@ You'll generate this:
   <use xlink:href="/Portals/_default/Skins/AccuTheme/dist/media/svg/bootstrap-icons.svg#star-fill"></use>
 </svg>
 ```
+Additional notes on Bootstrap below.
+
 ### FontAwesome Pro
 
 Accuraty has and uses a full FontAwesome Pro license on most projects.
