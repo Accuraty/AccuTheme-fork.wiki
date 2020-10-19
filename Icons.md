@@ -34,7 +34,7 @@ See [Resources to get it added to the project](/AccuTheme/wiki/Resources).
 Usage... [WIP]
 
 
-##### More notes on Bootstrap Icons/Sprites
+#### More notes on Bootstrap Icons/Sprites
 
 Bootstrap Icons have almost everything we need, but they are crucially missing social media icons. However, this is solved by continuing to have an AccuTheme SVG sprite file (we previously called this `all.svg`, which, yeah, was a stupid name). The benefit to having our own file is we'll have a ready-made place for custom icons.
 
