@@ -31,6 +31,8 @@ Accuraty has and uses a full FontAwesome Pro license on most projects.
 
 See [Resources to get it added to the project](/AccuTheme/wiki/Resources).
 
+Usage... [WIP]
+
 
 ##### More notes on Bootstrap Icons/Sprites
 
