@@ -23,15 +23,20 @@ You'll generate this:
   <use xlink:href="/Portals/_default/Skins/AccuTheme/dist/media/svg/bootstrap-icons.svg#star-fill"></use>
 </svg>
 ```
+ 
+You can search and find them [here, Bootstrap Icons library](https://icons.getbootstrap.com/).
+
 Additional notes on Bootstrap below.
 
 ### FontAwesome Pro
 
-Accuraty has and uses a full FontAwesome Pro license on most projects.
+Accuraty has and uses a full FontAwesome Pro license on most projects. The big difference is that (so far) they are the main ones available in 2sxc so we can make them available and useful to the client via the UI (Content-Types; text fields, use the input type: icon-picker).
 
 [WIP]
 
 See [Resources to get it added to the project](/Accuraty/AccuTheme/wiki/Resources).
+
+You can search and find them [here, FontAwesome gallery](https://fontawesome.com/icons)
 
 Usage... [WIP]
 
