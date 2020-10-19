@@ -8,7 +8,7 @@
 
 ### [Common Examples of Adding JS and CSS stuff in _preheader.ascx](/Accuraty/AccuTheme/wiki/Resources) [WIP]
 
-### [Using Icons/Sprites - Bootstrap and FontAwesome supported](Accuraty/AccuTheme/wiki/Icons) [WIP]
+### [Using Icons/Sprites - Bootstrap and FontAwesome supported](/Accuraty/AccuTheme/wiki/Icons) [WIP]
 
 
 Notes:
