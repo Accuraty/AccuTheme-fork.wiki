@@ -52,11 +52,10 @@ This would be the same code snippets as above, except the function you use would
 ```
 
 See the code:
-- [Gulp task to get Bootstrap's SVGs](/Accuraty/AccuTheme/gulpfile.js/tasks/copy.js)
-- [AccuKit functions](https://github.com/chrismlusk/accuraty-templates/blob/AccuTheme/app/App_Code/AccuKit.cshtml#L46-L60)
-- [Example use in a Skin template](https://github.com/chrismlusk/accuraty-templates/blob/AccuTheme/app/Portals/_default/Skins/AccuTheme/includes/_header.ascx#L1-L2)
-- [Example use in a Razor file](https://github.com/chrismlusk/accuraty-templates/blob/AccuTheme/app/Portals/_default/Skins/AccuTheme/menus/NavPrimary/NavPrimary.cshtml#L113)
-
+- [Gulp task to get Bootstrap's SVGs](/chrismlusk/accuraty-templates/blob/AccuTheme/gulpfile.js/tasks/copy.js)
+- [AccuKit functions](/chrismlusk/accuraty-templates/blob/AccuTheme/app/App_Code/AccuKit.cshtml#L46-L60)
+- [Example use in a Skin template](/chrismlusk/accuraty-templates/blob/AccuTheme/app/Portals/_default/Skins/AccuTheme/includes/_header.ascx#L1-L2)
+- [Example use in a Razor file](/chrismlusk/accuraty-templates/blob/AccuTheme/app/Portals/_default/Skins/AccuTheme/menus/NavPrimary/NavPrimary.cshtml#L113)
 
 
 In brief we use DNN skin objects (usually in _preheader.ascx) to tell DNN's page build to get the CSS item on the page and then just wire things up in to Bootstrap in src/styles/theme/_variables.scss in the Typography section.
@@ -65,8 +64,8 @@ Temporary example of a simple Intranet with on-brand fonts defined in Adobe Font
 
 Get the TypeKit CSS "on the page"
 
-[{theme}/includes/_preheader.ascx](https://github.com/Accuraty/CHRC-AppMgmt2020/blob/44764d1fd3ba6d02a62ea10cdf1ef1df16c733f9/app/Portals/_default/Skins/AccuTheme/includes/_preheader.ascx#L43)
+[{theme}/includes/_preheader.ascx](/Accuraty/CHRC-AppMgmt2020/blob/44764d1fd3ba6d02a62ea10cdf1ef1df16c733f9/app/Portals/_default/Skins/AccuTheme/includes/_preheader.ascx#L43)
 
 Brand-define the fonts for self-documentation and get them used everywhere by Bootstrap, in this case we are setting Lato as the used-everywhere sans-serif font and then also added roboto-monospace for any pre/code needs
 
-[src/styles/theme/_variables.scss](https://github.com/Accuraty/CHRC-AppMgmt2020/blob/44764d1fd3ba6d02a62ea10cdf1ef1df16c733f9/src/styles/theme/_variables.scss#L140)
+[src/styles/theme/_variables.scss](/Accuraty/CHRC-AppMgmt2020/blob/44764d1fd3ba6d02a62ea10cdf1ef1df16c733f9/src/styles/theme/_variables.scss#L140)
