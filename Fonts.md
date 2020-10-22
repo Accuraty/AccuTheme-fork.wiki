@@ -8,7 +8,7 @@ In brief we use DNN skin objects (usually in _preheader.ascx) to tell DNN's page
 
 Temporary example of a simple Intranet with on-brand fonts defined in Adobe Fonts (TypeKit).
 
-Get the TypeKit CSS "on the page"
+Get the TypeKit CSS "on the page" using DnnCssInclude
 
 ```
 <%-- Adobe Fonts (TypeKit)
