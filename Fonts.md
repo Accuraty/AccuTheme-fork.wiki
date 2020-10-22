@@ -10,7 +10,18 @@ Temporary example of a simple Intranet with on-brand fonts defined in Adobe Font
 
 Get the TypeKit CSS "on the page"
 
-[{theme}/includes/_preheader.ascx](https://github.com/Accuraty/CHRC-AppMgmt2020/blob/44764d1fd3ba6d02a62ea10cdf1ef1df16c733f9/app/Portals/_default/Skins/AccuTheme/includes/_preheader.ascx#L43)
+```
+<%-- Adobe Fonts (TypeKit)
+- https://fonts.adobe.com/my_fonts#web_projects-section
+- kit includes font1, font2a, font2b (so far)
+--%>
+<dnn:DnnCssInclude
+  FilePath="https://use.typekit.net/ggg8eee.css"
+  Priority="1"
+  runat="server"
+/>
+```
+_Note: should priority be 1?_
 
 Brand-define the fonts for self-documentation and get them used everywhere by Bootstrap, in this case we are setting Lato as the used-everywhere sans-serif font and then also added roboto-monospace for any pre/code needs
 
