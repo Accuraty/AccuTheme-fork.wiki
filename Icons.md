@@ -1,4 +1,4 @@
-# How do I Icon sets like Bootstrap or FontAwesome?
+# How do I use Icon sets like Bootstrap or FontAwesome?
 
 ## Quick Overview
 
