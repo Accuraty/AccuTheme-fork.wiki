@@ -8,5 +8,5 @@ Temporary example of a simple Intranet with on-brand colors.
 [src/styles/theme/_variables.scss](/Accuraty/CUA2020/blob/master/src/styles/theme/_variables.scss#L118)
 * Brand colors defined at Line 84+
 * Bootstrap base $colors at line 98+
-* Bootstrap $theme-colors (primary, secondary, light, and dark) applied [at lines 374+](/Accuraty/CUA2020/blob/master/src/styles/theme/_variables.scss#L345)
+* Bootstrap $theme-colors (primary, secondary, light, and dark) applied [at lines 374+](/Accuraty/CUA2020/blob/master/src/styles/theme/_variables.scss#L358)
 
